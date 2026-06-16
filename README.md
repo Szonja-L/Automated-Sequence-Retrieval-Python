@@ -1,4 +1,4 @@
-# 🧬 Automated NCBI Sequence Retrieval — Biopython Pipeline
+# 🧬 Automated NCBI Sequence Retrieval - Biopython Pipeline
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -9,7 +9,7 @@
 
 > **Portfolio Project 5** · Bioinformatics Data Engineering · Python
 
-A production-ready Python pipeline that **automatically downloads 100 mRNA sequences** from NCBI GenBank using Biopython's Entrez API — replacing repetitive click-by-click downloading with a single command.
+A production-ready Python pipeline that **automatically downloads 100 mRNA sequences** from NCBI GenBank using Biopython's Entrez API, replacing repetitive click-by-click downloading with a single command.
 
 ---
 
@@ -40,10 +40,10 @@ cd ncbi-sequence-retrieval
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3a. Full pipeline — demo mode (no NCBI account needed)
+# 3a. Full pipeline - demo mode (no NCBI account needed)
 python pipeline.py --demo
 
-# 3b. Full pipeline — live NCBI download
+# 3b. Full pipeline - live NCBI download
 python pipeline.py --email your.real@email.com
 
 # 4. Or run individual steps:
@@ -262,7 +262,7 @@ The notebook covers:
 
 ## 👩‍💻 Author
 
-**Szonja Weigl** — Bioinformatics Portfolio
+**Szonja Lippert** — Bioinformatics Portfolio
 
 *This project is part of a series demonstrating practical bioinformatics skills using real computational tools and publicly available data.*
 
