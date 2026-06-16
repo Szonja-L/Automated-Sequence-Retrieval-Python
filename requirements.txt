@@ -1,0 +1,12 @@
+# NCBI Sequence Retrieval — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+biopython>=1.80
+pandas>=1.5
+matplotlib>=3.5
+numpy>=1.23
+tqdm>=4.64
+
+# Optional — for Jupyter notebook
+# jupyter>=1.0
+# ipykernel>=6.0
